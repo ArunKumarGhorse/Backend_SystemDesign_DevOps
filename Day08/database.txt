@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Arun Kumar",
+    "accountNumber": "ACC1001",
+    "email": "arun@gmail.com",
+    "balance": 25000
+  },
+  {
+    "id": 2,
+    "name": "Rahul Sharma",
+    "accountNumber": "ACC1002",
+    "email": "rahul@gmail.com",
+    "balance": 40000
+  },
+  {
+    "id": 3,
+    "name": "Priya Verma",
+    "accountNumber": "ACC1003",
+    "email": "priya@gmail.com",
+    "balance": 35000
+  },
+  {
+    "id": 4,
+    "name": "Vijay Kumar",
+    "accountNumber": "ACC1006",
+    "email": "vijay@gmail.com",
+    "balance": 30000
+  }
+]
