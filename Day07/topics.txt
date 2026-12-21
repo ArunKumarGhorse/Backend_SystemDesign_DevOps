@@ -7,7 +7,9 @@ what if Binery Tree used, TC in CRUD, CONS
 
 what if AVL tree used to store data, TC in CRUD and CONS, disk read time *
 
-why B+Tree used and internal working, TC in CRUD
+what if B tree used to store data, TC in CRUD and CONS, disk read time * => [Keys + Actual data address]
+
+why B+Tree used and internal working, TC in CRUD [Keys + Actual data address only in LEAF NODES] imrove "RANGE QUERY"
 how it reduce disk read count *
 
 ALL CONCEPTS USING "FIRST THOUGHT PRINCIPLE" AS ALWAYS
