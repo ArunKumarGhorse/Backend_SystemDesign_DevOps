@@ -1,0 +1,5 @@
+Confidietiality
+data integrity
+authentication
+non repudation
+ENCODING/DECODING ||  ENCRIPTION/DISCRIPTION (uses KEY) || HASHING (Ireversible)
