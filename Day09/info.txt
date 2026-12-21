@@ -1,0 +1,3 @@
+username: arunghorse1_db_user
+pass:
+str: mongodb+srv://arunghorse1_db_user:<dbPass>@cluster0.0h2tylm.mongodb.net/
