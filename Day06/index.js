@@ -3,6 +3,17 @@ import { products } from "./data.js";
 const app = express();
 // middleware
 app.use(express.json());
+
+const isVarified = false;
+//middleware
+app.use("/product",(req,res,next)=>{
+    if(!isVarified){
+        res.send("Kindly Login");
+        return;
+    }
+    next();
+})
+
 // route parameter
 app.get("/product/:id", (req, res) => {
     // req.params.id
